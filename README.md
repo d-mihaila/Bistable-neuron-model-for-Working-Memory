@@ -2,7 +2,7 @@
 
 Code for the paper
 
-> **Spike-efficient working memory with bistability through neuromodulation for neuromorphic hardware**
+> **Neuromodulated bistability for spike-efficient working memory in neuromorphic hardware**
 > Daria Mihaila, Loris Mendolia and Guillaume Drion
 > Neuroengineering Laboratory, University of Liège, Belgium
 > Submitted to NICE 2027
