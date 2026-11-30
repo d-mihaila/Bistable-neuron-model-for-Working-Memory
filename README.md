@@ -97,7 +97,7 @@ The scripts skip networks and runs that already exist. Move a run out of `result
 
 ```bibtex
 @inproceedings{mihaila2027bistability,
-  title     = {Spike-efficient working memory with bistability through neuromodulation for neuromorphic hardware},
+  title     = {Neuromodulated bistability for spike-efficient working memory in neuromorphic hardware},
   author    = {Mihaila, Daria and Mendolia, Loris and Drion, Guillaume},
   journal = {},
   year      = {2027},
